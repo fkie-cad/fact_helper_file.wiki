@@ -1,6 +1,6 @@
 # Case Study: Unkown Firmware Container
 
-Congrats! You have a unknown firmware container and not only one but multiple files of the same container type.
+Congrats! You have an unknown firmware container and not only one but multiple files of the same container type.
 
 First you will try to discern common and uncommon bytes between the containers. Any magic or other useable info for a file type will be shared among all files and usually at the same offset. To identify common bytes you can either "look on the files" or use tooling to help your poor eyes find them faster. Luckily in about XX % of the cases (XX being somewhere in the 80s, according to my experience) the magic will be at the very start of the binary (think of `ELF` in elf binaries). As existing tool for help I would propose *binwalk* with the *-W* flag. You can also write some short python script to identify common bytes.
 
