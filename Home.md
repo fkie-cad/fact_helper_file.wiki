@@ -24,3 +24,5 @@ Your newly created mime-types should hold the following naming conditions:
 | Compression Streams | compression/NAME |
 
 :thumbsup: Hint: In many cases a file signature is already present in the official file [repository](https://github.com/file/file/tree/master/magic/Magdir), but no mime Type is defined. You could copy the signature definition and add a mime definition in this case.
+
+See our [case study](https://github.com/fkie-cad/fact_helper_file/wiki/Case-Study:-Unkown-Firmware-Container) for more help on writing your signature.
