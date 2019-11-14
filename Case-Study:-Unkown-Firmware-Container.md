@@ -35,7 +35,7 @@ The common bytes are `53 44 4E 00 01`. In file magic definition one can define a
 ```
 0	string	\x53\x44\x4E\x00\x01	Some unknown container
 ```
-where `0` is the offset of our string in the file `string` is the type definition (for more on types see the [docs]()), `\x53\x44\x4E\x00\x01` is our string and `Some unknown container` is the "full" file type that will be shown if our signature is found.
+where `0` is the offset of our string in the file `string` is the type definition (for more on types see the [docs](https://linux.die.net/man/5/magic)), `\x53\x44\x4E\x00\x01` is our string and `Some unknown container` is the "full" file type that will be shown if our signature is found.
 To enable the *file* command of also showing a mime type you have to add a `!:mime` definition after the signature:
 ```
 0	string	\x53\x44\x4E\x00\x01	Some unknown container
